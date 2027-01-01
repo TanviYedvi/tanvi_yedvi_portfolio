@@ -17,7 +17,7 @@ function ProjectCard({ p }: { p: Project }) {
       className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel transition-colors hover:border-violet/60">
       <div className="relative aspect-video bg-gradient-to-br from-violet/30 via-panel to-ink">
         {p.image
-          ? <Image src={p.image} alt={`${p.name} dashboard screenshot`} fill sizes="(min-width:768px) 50vw, 100vw" className="object-contain" />
+          ? <Image src={p.image} alt={`${p.name} screenshot`} fill sizes="(min-width:768px) 50vw, 100vw" className="object-contain" />
           : <Icon className="absolute inset-0 m-auto size-14 text-lav/70" strokeWidth={1.25} aria-hidden />}
         {p.featured && <span className="absolute top-3 left-3 rounded-full bg-violet px-3 py-1 text-xs font-medium">Featured</span>}
       </div>
