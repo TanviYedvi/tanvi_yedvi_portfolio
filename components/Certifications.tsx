@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { Award, Expand, X } from "lucide-react";
 import { certifications } from "@/lib/data";
 import { Reveal } from "./Reveal";
@@ -26,19 +25,7 @@ export function Certifications() {
         {certifications.map((c, i) => (
           <Reveal key={c.name} delay={(i % 2) * 0.08} className="h-full">
             <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel transition duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_-12px_rgba(139,92,246,0.45)]">
-              {c.image ? (
-                <button type="button" onClick={() => setSelected(c)} aria-label={`Open ${c.name} certificate`}
-                  className="relative block aspect-[4/3] w-full cursor-zoom-in bg-black">
-                  <span className="absolute inset-3">
-                    <Image src={c.image.src} alt={`${c.name} certificate from ${c.issuer}`} fill quality={75}
-                      sizes="(min-width: 1152px) 540px, (min-width: 768px) 50vw, 100vw"
-                      className="object-contain transition duration-300 group-hover:scale-[1.02]" />
-                  </span>
-                </button>
-              ) : (
-                <div className="grid aspect-[4/3] place-items-center bg-black text-sm text-mist">Certificate image coming soon</div>
-              )}
-              <div className="flex flex-1 flex-col border-t border-white/10 p-5">
+              <div className="flex flex-1 flex-col p-5">
                 <h3 className="font-display text-lg font-semibold">{c.name}</h3>
                 <p className="mt-1 text-sm text-mist">{c.issuer}</p>
                 <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-4">
