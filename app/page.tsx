@@ -1,7 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
-import { Award, Briefcase, GraduationCap, Mail } from "lucide-react";
+import { Briefcase, GraduationCap, Mail } from "lucide-react";
 import { certifications, experience, profile, schooling, skills } from "@/lib/data";
+import { Certifications } from "@/components/Certifications";
 import { ContactForm } from "@/components/ContactForm";
 import { Hero } from "@/components/Hero";
 import { GitHubIcon, LinkedInIcon } from "@/components/Icons";
@@ -77,17 +78,8 @@ export default function Home() {
         </Section>
 
         {certifications.length > 0 && (
-          <Section id="certifications" eyebrow="Certifications" title="Courses and credentials">
-            <div className="grid gap-5 sm:grid-cols-2">
-              {certifications.map((c) => (
-                <Reveal key={c.name} className={card}>
-                  <Award className="mb-3 text-violet" aria-hidden />
-                  <h3 className="font-semibold">{c.name}</h3>
-                  <p className="text-sm text-mist">{c.issuer}{c.year && ` · ${c.year}`}</p>
-                  {c.url && <a href={c.url} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm text-lav underline">View certificate</a>}
-                </Reveal>
-              ))}
-            </div>
+          <Section id="certifications" eyebrow="Certifications" title="Certifications &amp; Credentials">
+            <Certifications />
           </Section>
         )}
 
