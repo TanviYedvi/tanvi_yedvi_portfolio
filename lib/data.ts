@@ -1,9 +1,8 @@
 // All site content lives here. Empty strings are hidden on the site.
 export const profile = {
   name: "Tanvi Yedvi",
-  role: "AI/ML Engineer | Generative AI Developer",
-  intro:
-    "Final-year B.Tech AI & Data Science student building AI-powered applications with RAG, LLMs, NLP and machine learning.",
+  role: "AI/ML Intern & Aspiring AI/ML Engineer",
+  intro: "Building AI-powered applications using Machine Learning, LLMs and Generative AI.",
   github: "https://github.com/TanviYedvi",
   linkedin: "https://www.linkedin.com/in/tanvi-yedvi/",
   email: "tanviyedvi@gmail.com",
@@ -18,9 +17,16 @@ export const skills: { title: string; items: string[] }[] = [
   { title: "Generative AI & NLP", items: ["LLMs", "RAG", "BGE-M3", "Ollama", "Llama 3", "Whisper", "TF-IDF", "Cosine Similarity"] },
   { title: "Machine Learning", items: ["Scikit-learn", "Regression", "Classification", "Clustering", "Recommendation Systems", "Feature Engineering", "Model Evaluation"] },
   { title: "Data Analysis & Visualization", items: ["Pandas", "NumPy", "Data Cleaning", "EDA", "Matplotlib", "Seaborn", "Power BI", "Excel"] },
+  { title: "Web Development", items: ["HTML", "CSS", "JavaScript", "React.js"] },
   { title: "Backend & Databases", items: ["FastAPI", "Pydantic", "SQLAlchemy", "REST APIs", "MySQL", "PostgreSQL"] },
   { title: "Programming", items: ["Python", "SQL"] },
   { title: "Tools", items: ["Git", "GitHub", "Jupyter Notebook", "VS Code", "Streamlit"] },
+];
+
+// Earlier education, newest first.
+export const schooling = [
+  { title: "Higher Secondary (HSC, 12th)", school: "Rani Parvati Devi Junior College, Sawantwadi", board: "Maharashtra State Board", year: "2023" },
+  { title: "Secondary (SSC, 10th)", school: "New English School, Bhedshi", board: "Maharashtra State Board", year: "2021" },
 ];
 
 export const experience = [

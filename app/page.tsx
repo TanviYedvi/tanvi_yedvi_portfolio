@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { Award, Briefcase, GraduationCap, Mail } from "lucide-react";
-import { certifications, experience, profile, skills } from "@/lib/data";
+import { certifications, experience, profile, schooling, skills } from "@/lib/data";
 import { ContactForm } from "@/components/ContactForm";
 import { Hero } from "@/components/Hero";
 import { GitHubIcon, LinkedInIcon } from "@/components/Icons";
@@ -65,6 +65,15 @@ export default function Home() {
             <p className="mt-1 text-mist">{profile.college}</p>
             <p className="mt-4 text-lav">Graduating {profile.graduation} · CGPA {profile.cgpa}</p>
           </Reveal>
+          <div className="mt-5 grid gap-5 md:grid-cols-2">
+            {schooling.map((s, i) => (
+              <Reveal key={s.title} delay={i * 0.08} className={card}>
+                <h3 className="font-display text-lg font-semibold">{s.title}</h3>
+                <p className="mt-1 text-mist">{s.school}</p>
+                <p className="mt-3 text-sm text-lav">{s.board} · {s.year}</p>
+              </Reveal>
+            ))}
+          </div>
         </Section>
 
         {certifications.length > 0 && (
